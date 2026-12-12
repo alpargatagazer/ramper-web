@@ -439,7 +439,7 @@ jobs:
           git push origin develop || true
 
       - name: Create GitHub Release
-        uses: softprops/action-gh-release@v3.0.4
+        uses: softprops/action-gh-release@v3.0.5
         with:
           tag_name: ${{ needs.build.outputs.new_version }}
           name: Ramper web ${{ needs.build.outputs.new_version }}
